@@ -1,0 +1,17 @@
+body {
+    background: linear-gradient(to right, #2275d4, #c4c113);
+    color: white;
+    
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    border-color: black;
+    border: 2px solid black;
+    font-size: 20px;
+}
+footer{
+    background: linear-gradient(to right, #11da97af, #e40c0c);
+        color: white;
+}
